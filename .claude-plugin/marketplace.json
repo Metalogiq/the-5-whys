@@ -1,0 +1,5 @@
+{
+  "name": "five-whys",
+  "owner": { "name": "lucario-05" },
+  "plugins": [{ "name": "five-whys", "source": "./" }]
+}

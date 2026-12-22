@@ -1,0 +1,5 @@
+{
+  "name": "five-whys",
+  "version": "1.0.0",
+  "description": "Digs for the why behind a request by asking why, one question per turn, until bedrock."
+}
