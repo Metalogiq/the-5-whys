@@ -33,16 +33,10 @@ Claude:  - root why: You want 20 minutes of decisions in the morning, and the re
 
 ## Install
 
-At the prompt of Claude Code in a terminal, type:
+In a terminal (needs [Node.js](https://nodejs.org)):
 
 ```
-/plugin install five-whys --marketplace lucario-05/five-whys
-```
-
-From a shell instead:
-
-```
-claude plugin install five-whys --marketplace lucario-05/five-whys
+npx skills add lucario-05/five-whys -g -a claude-code
 ```
 
 Or copy [`skills/five-whys/SKILL.md`](skills/five-whys/SKILL.md) to `~/.claude/skills/five-whys/SKILL.md`.
@@ -52,10 +46,10 @@ Or copy [`skills/five-whys/SKILL.md`](skills/five-whys/SKILL.md) to `~/.claude/s
 Type the command, followed by your request:
 
 ```
-/five-whys:five-whys give me a summary of the open issues
+/five-whys give me a summary of the open issues
 ```
 
-If you copied the file, the command is `/five-whys`. The skill only runs when you type it; Claude never starts it by itself.
+The skill only runs when you type it; Claude never starts it by itself.
 
 ## Does it help?
 
@@ -74,5 +68,9 @@ The rule that finding facts is the agent's job comes from Matt Pocock's grilling
 ## Remove
 
 ```
-/plugin uninstall five-whys
+npx skills remove five-whys -g
 ```
+
+## License
+
+[MIT](LICENSE)
